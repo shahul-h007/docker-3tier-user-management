@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Management Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>User Management</h1>
+            <p>Manage your application users</p>
+        </header>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h3>Total Users</h3>
+                <p id="userCount">0</p>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <h2>Add New User</h2>
+
+            <form id="userForm">
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter email"
+                    required
+                >
+
+                <button type="submit">Add User</button>
+            </form>
+        </section>
+
+        <section class="users-section">
+            <h2>Users List</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="userList">
+                    <!-- Users will appear here -->
+                </tbody>
+            </table>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
